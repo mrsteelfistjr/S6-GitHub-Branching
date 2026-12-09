@@ -1,2 +1,3 @@
-# S6-GitHub-Branching
-Repository for demonstrating Git branching, pull requests, and merging for Standard S6.
+## About This Repository
+
+This repository demonstrates my understanding of Git and GitHub. I am practicing creating branches, making changes, opening pull requests, and merging changes into the main branch.
